@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Livello_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 200 250">
+  <!-- Generator: Adobe Illustrator 29.8.4, SVG Export Plug-In . SVG Version: 2.1.1 Build 6)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #d299e0;
+      }
+
+      .st1 {
+        fill: #f0b0ff;
+      }
+
+      .st2 {
+        fill: #b584c1;
+      }
+
+      .st3 {
+        fill: #8c6296;
+      }
+    </style>
+  </defs>
+  <rect class="st3" width="200" height="250"/>
+  <rect class="st2" width="34.1" height="250"/>
+  <rect class="st2" x="171.6" width="28.4" height="250"/>
+  <rect class="st1" y="77.9" width="200" height="7.9"/>
+  <polygon class="st0" points="0 78.1 34.3 58.5 171.5 58.5 200 77.9 0 78.1"/>
+  <polygon class="st0" points="0 163.6 34.3 144 171.5 144 200 163.6 0 163.6"/>
+  <polygon class="st0" points="0 250 34.3 230.4 171.5 230.4 200 250 0 250"/>
+  <rect class="st1" y="163.6" width="200" height="7.9"/>
+</svg>
