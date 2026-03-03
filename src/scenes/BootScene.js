@@ -11,10 +11,11 @@ export default class BootScene extends Phaser.Scene {
     this.load.tilemapTiledJSON("clinic-map", mapUrl);
     this.load.image("tiles-apartment", aptUrl);
     if (!UI_FLAGS.textOnly) {
-      const cabinetBodyUrl = new URL("../assets/UI/cabinet-body.svg", import.meta.url).href;
-      const cabinetDoorUrl = new URL("../assets/UI/cabinet-door.svg", import.meta.url).href;
-      const cartInnerUrl = new URL("../assets/UI/CART-inner.svg", import.meta.url).href;
-      const cartOuterUrl = new URL("../assets/UI/CART-outer.svg", import.meta.url).href;
+      // Force Vite to emit real files (avoid data: inline SVG that breaks Phaser's loader)
+      const cabinetBodyUrl = new URL("../assets/UI/cabinet-body.svg?url", import.meta.url).href;
+      const cabinetDoorUrl = new URL("../assets/UI/cabinet-door.svg?url", import.meta.url).href;
+      const cartInnerUrl = new URL("../assets/UI/CART-inner.svg?url", import.meta.url).href;
+      const cartOuterUrl = new URL("../assets/UI/CART-outer.svg?url", import.meta.url).href;
       this.load.svg("ui-cabinet-body", cabinetBodyUrl, { width: 200, height: 250 });
       this.load.svg("ui-cabinet-door", cabinetDoorUrl, { width: 200, height: 250 });
       this.load.svg("ui-cart-inner", cartInnerUrl, { width: 222, height: 264 });
